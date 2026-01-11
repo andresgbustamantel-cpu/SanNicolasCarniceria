@@ -1,0 +1,122 @@
+header{
+    background-color: rgb(231, 194, 139);
+}
+
+nav{
+    background-color: rgb(26, 23, 30);
+}
+
+main{
+    background-color: rgb(198, 160, 233);
+}
+
+aside {
+    background-color: rgb(60, 52, 68);
+}
+footer{
+    background-color: rgb(223, 196, 160); 
+}
+
+/*@media  all and (min-width:1024px){*/
+
+.contenedor_flex {
+display: flex;
+flex-direction:column;
+}
+
+
+.contenedor_central_flex {
+display: flex;
+flex-direction: row;
+flex-wrap: nowrap;
+}
+
+header{
+    border: solid 4px;
+    color: rgb(199, 158, 77);
+height: 25vh;
+background-image: url(https://i.pinimg.com/736x/f6/d5/c4/f6d5c463edf765f238b5c771e25aed46.jpg);
+}
+
+nav{
+     border: solid 3px;
+    color: rgb(199, 158, 77);
+width: 9%;
+height: 120vh;
+}
+
+main{
+  border: solid 3px;
+    color: rgb(79, 61, 25);  
+width: 75%;
+
+}
+
+aside{
+    border: solid 3px;
+    color: rgb(199, 158, 77);
+    width: 19%;
+   
+}
+
+footer{
+    border: solid 3px;
+    color: rgb(199, 158, 77);
+    height: 8vh;
+    text-align: center;
+    padding: 30px;
+    font-size: 1.5em;
+    color: rgb(46, 43, 43);
+}
+/*}*/
+
+.logo img{
+    width: 250px;
+    height: 210px;
+    margin-top: 10px;
+    margin-left: 55px;
+    margin-bottom:-100px;
+}
+  
+.logo span{
+    color: black;
+    font-size: 3.3em;
+    margin-left: 200px;
+
+}
+
+.boton{
+    width: 133px;
+    background-color: rgb(233, 155, 59);
+    padding: 33px 33px;
+    border-radius: 7px;
+    margin: 6;
+    margin-top: 55px;
+}
+
+.boton a{
+    color: brown;
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+    font-size: 2.2em;
+
+}
+p {
+    text-align: justify;
+    font-size: 1.5em;
+    padding: 25px 25px;
+}
+.corte img {
+    width: 369px;
+    height: 320px;
+}
+
+img :hover{
+    transform:scale(0.9);
+    border-radius: 30%;
+}
+
+/*}*/
